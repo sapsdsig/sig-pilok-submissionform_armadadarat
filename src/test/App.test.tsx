@@ -143,7 +143,7 @@ describe("PILOK Armada Truk", () => {
     expect(screen.getByText("MADIUN")).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Data Armada Truk" })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Ringkasan Armada Truk" })).toBeInTheDocument();
-    const context = screen.getByText("Data yang ditampilkan pada menu ini merupakan data yang telah digunakan di Evaluasi HY 2026");
+    const context = screen.getByText("Data yang ditampilkan pada menu ini merupakan data yang telah digunakan di Evaluasi Q3 2026");
     const instruction = screen.getByText("Masukkan jumlah unit berdasarkan kapasitas dan status kepemilikan.");
     expect(context).toHaveClass("text-base", "font-semibold", "text-slate-700");
     expect(context.compareDocumentPosition(instruction) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
